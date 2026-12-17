@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.vercel/
+coverage/
+.env*
+npm-debug.log*
+next-env.d.ts
